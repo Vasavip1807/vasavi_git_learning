@@ -1,3 +1,9 @@
 changig the master data
 making it conflict
+<<<<<<< HEAD
 making rebase chnages
+=======
+doing the chnages
+adding some data
+
+>>>>>>> 4ba4010 (added to bug_fix)
